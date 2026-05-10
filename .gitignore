@@ -1,0 +1,15 @@
+Baranets/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+data/
+postgres_data/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
